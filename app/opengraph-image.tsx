@@ -67,12 +67,12 @@ const LINES: { x: number; y: number; w: number; r: number; o: number }[] = [
 ]
 
 export default async function OpengraphImage() {
-  const heading = "I moved to San Francisco and went all in. Manuel David Founding engineer at Configure"
+  const heading = "I moved to San Francisco and went all in. Manuel David Chief Technology Officer at Configure"
   const fieldText = WORDS.map((w) => w.t).join("")
   const [serif, serifItalic, sans] = await Promise.all([
     loadGoogleFont("Inter", 0, heading + fieldText),
     loadGoogleFont("Inter", 0, heading + fieldText),
-    loadGoogleFont("IBM Plex Sans", 0, heading + fieldText + "Founding engineer at Configure · San Francisco manueldavid.dev"),
+    loadGoogleFont("IBM Plex Sans", 0, heading + fieldText + "Chief Technology Officer at Configure · San Francisco manueldavid.dev"),
   ])
 
   const fonts: NonNullable<ConstructorParameters<typeof ImageResponse>[1]>["fonts"] = []
@@ -144,8 +144,8 @@ export default async function OpengraphImage() {
           <div
             style={{
               display: "flex",
-              alignItems: "baseline",
-              gap: 16,
+              flexDirection: "column",
+              gap: 6,
               marginBottom: 18,
             }}
           >
@@ -153,7 +153,7 @@ export default async function OpengraphImage() {
               Manuel David
             </div>
             <div style={{ fontSize: 19, color: MUTE, fontFamily: sans ? "Plex" : "sans-serif" }}>
-              Founding engineer at Configure · San Francisco
+              Chief Technology Officer at Configure · San Francisco
             </div>
           </div>
           <div

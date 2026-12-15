@@ -6,11 +6,11 @@ import { display, body, mono, future } from "@/lib/fonts"
 
 const SITE_URL = "https://manueldavid.dev"
 const SITE_DESCRIPTION =
-  "Building context infrastructure for AI agents. Founding Engineer at Configure and founder of Paradigm, based in San Francisco."
+  "Building context infrastructure for AI agents. Chief Technology Officer at Configure and founder of Paradigm, based in San Francisco."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Manuel David — Founding Engineer at Configure",
+  title: "Manuel David — Chief Technology Officer at Configure",
   description: SITE_DESCRIPTION,
   generator: "Manuel David Portfolio",
   icons: {
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     apple: [{ url: "/apple-touch-icon.png", type: "image/png", sizes: "180x180" }],
   },
   openGraph: {
-    title: "Manuel David — Founding Engineer at Configure",
+    title: "Manuel David — Chief Technology Officer at Configure",
     description: SITE_DESCRIPTION,
     url: SITE_URL,
     siteName: "Manuel David",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Manuel David — Founding Engineer at Configure",
+    title: "Manuel David — Chief Technology Officer at Configure",
     description: SITE_DESCRIPTION,
     creator: "@manny2techy",
   },

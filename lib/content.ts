@@ -4,7 +4,7 @@ export type Status = WorkStatus | ProjectStatus;
 
 export const profile = {
   name: "Manuel David",
-  role: "Founding Engineer",
+  role: "Chief Technology Officer",
   company: "Configure",
   companyUrl: "https://configure.dev",
   location: "San Francisco, CA",
@@ -57,7 +57,7 @@ export type WorkEntry = {
 
 export const work: readonly WorkEntry[] = [
   {
-    company: "Configure", role: "Founding Engineer", status: "current",
+    company: "Configure", role: "Chief Technology Officer", status: "current",
     dates: "2026 to now",
     blurb: "Context infrastructure for AI agents. One profile that travels with you across every agent you use. I was a customer first. Then I joined to build it.",
     url: "https://configure.dev",

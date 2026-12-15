@@ -6,7 +6,7 @@ import { hfInter, hfMono } from "@/components/hero-field/fonts"
 export const metadata: Metadata = {
   title: "Manuel David",
   description:
-    "I moved to San Francisco and went all in on building. Founding engineer at Configure, founder of Paradigm and Nouvo. My life, drawn as a living context map.",
+    "I moved to San Francisco and went all in on building. Chief Technology Officer at Configure, founder of Paradigm and Nouvo. My life, drawn as a living context map.",
 }
 
 /**

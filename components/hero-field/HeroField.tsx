@@ -325,7 +325,7 @@ export function HeroField({
               >
                 <h1 className={styles.kickerName}>{profile.name}</h1>
                 <p className={styles.kickerRole}>
-                  Founding engineer at{" "}
+                  Chief Technology Officer at{" "}
                   <a
                     className={styles.inlineLink}
                     href={profile.companyUrl}

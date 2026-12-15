@@ -21,7 +21,7 @@ gsap.registerPlugin(useGSAP, SplitText)
  *   FIGURE — Manuel's full-body portrait, centred/right, bleeding off the bottom
  *            edge like a driver standing on the grid. Warm-graded + soft-edged
  *            so it reads as one art-directed layer, not a pasted crop.
- *   FRONT  — top-left metadata (San Francisco / Founding Engineer @ Configure),
+ *   FRONT  — top-left metadata (San Francisco / Chief Technology Officer @ Configure),
  *            the name MANUEL / DAVID bottom-left in Anton bleeding off the left,
  *            the value-prop + CTAs, and the stat rail on the right.
  *
@@ -283,7 +283,7 @@ export function Hero() {
           >
             <span className="text-foreground/90">{profile.location}</span>
             <span className="inline-flex items-center">
-              Founding Engineer{" "}
+              Chief Technology Officer{" "}
               <span className="mx-[0.35em] text-muted-foreground/50">at</span>
               <a
                 href={profile.companyUrl}

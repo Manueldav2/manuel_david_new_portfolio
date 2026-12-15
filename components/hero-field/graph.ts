@@ -148,7 +148,7 @@ export const nodes: readonly MindNode[] = [
     y: 0.12,
     z: 0.3,
     story:
-      "Founding engineer means nobody is upstream of me: the schema, the deploy, and the 2 a.m. page are all mine. That is exactly the amount of responsibility I came out here to find.",
+      "As CTO, nobody is upstream of me on the technical side: the schema, the deploy, and the 2 a.m. page are all mine. That is exactly the amount of responsibility I came out here to find.",
     link: { label: "configure.dev", href: "https://configure.dev" },
   },
   {
@@ -689,7 +689,7 @@ export const edges: readonly (readonly [string, string])[] = [
   // The wall, and what he did about it
   ["context", "configure"], // the context wall is the reason Configure made sense
   ["context", "ultron"], // Ultron was his scrappy homemade answer to the same wall
-  ["customer-first", "configure"], // the customer became the founding engineer
+  ["customer-first", "configure"], // the customer became the CTO
   ["configure", "paradigm"], // he was a Configure customer through Paradigm before he joined
   ["configure", "agents"], // Configure is context infrastructure FOR agents
   ["agent-to-agent", "configure"], // agents talking to agents is the world Configure equips
